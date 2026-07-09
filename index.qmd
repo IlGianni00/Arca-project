@@ -33,3 +33,14 @@ another sub section
 #### My paragraph
 
 This is a paragraph
+
+![gatto](img/GATTO2.png){#fig-gatto}
+
+This is an in-line equation $y = \beta_0 + \beta_1 X + \varepsilon$
+
+This is an  equation $$z = \dfrac{\bar{x} -\mu}{\sigma}$${#eq-myequation}
+
+in @eq-myequation c'è un'equazione
+
+
+
