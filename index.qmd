@@ -17,10 +17,15 @@ format:
     dark: superhero
 self-contained: true
 lang: it
+bibliography: biblio.bib
+reference-location: margin
+citation-location: margin
 ---
 # Presentation
 
-This is my website
+This is my website [@ggplot]!
+
+
 
 ## Sub representation
 
@@ -35,6 +40,7 @@ another sub section
 This is a paragraph
 
 ![gatto](img/GATTO2.png){#fig-gatto}
+@fig-gatto is simpatico
 
 This is an in-line equation $y = \beta_0 + \beta_1 X + \varepsilon$
 
@@ -42,5 +48,33 @@ This is an  equation $$z = \dfrac{\bar{x} -\mu}{\sigma}$${#eq-myequation}
 
 in @eq-myequation c'è un'equazione
 
+:::{.column-margin}
+
+$$z = \dfrac{x - \mu}{\sigma}$$
+
+:::
+
+this is [surely not a link](http://www.unipd.it/)
+
+
+::: {.grid}
+
+::: {.g-col-4}
+1st column
+:::
+
+::: {.g-col-4}
+2nd column
+:::
+
+::: {.g-col-4}
+3rd column
+:::
+
+::: {.g-col-4}
+
+:::
+
+:::
 
 
