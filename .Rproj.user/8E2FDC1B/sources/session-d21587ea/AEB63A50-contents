@@ -3,10 +3,6 @@ title: "Code Chunks"
 author: "Gianni"
 format:
   html:
-    code-tools: 
-     source: true
-     toggle: false
-     caption: Show the code for this document
    grid:
       sidebar-width: 300px
       body-width: 900px
@@ -31,16 +27,18 @@ another sub section
 ---
 
 ```{r}
-#|lst-label: lst-default
-#|lst-label: default settings
+#| lst-label: lst-default
+#| lst-cap: default settings
+
+library(ggplot2)
 head(cars)
 ```
 
 @lst-default presents the default setting of the code chunks
 
 ```{r}
-#|echo: false
-#|lst.label: lst-echoF
+#| echo: false
+#| lst-label: lst-echoF
 
 head(cars)
 ```
@@ -48,8 +46,8 @@ head(cars)
 ```{r}
 #|echo: true
 #|eval: false
-#|lst.label: lst-echoF
-#|lst.label: Echo TRUE, EVAL FALSE
+#|lst-label: lst-echoF
+#|lst-cap: Echo TRUE, EVAL FALSE
 head(cars)
 ```
 
@@ -58,7 +56,7 @@ head(cars)
 #|fig-cap: a normal distribution
 x=seq(-3.2,length.out=10000)
 dx=dnorm(x)
-plot(x,dx,type="l",cex=2,lw=3)
+plot(x,dx,type="l",cex=2,lwd=3)
 ```
 
 @fig-normalPropeties illustrates properties @fig-normalPropeties1, @fig-normalPropeties2, @fig-normalPropeties3
@@ -68,9 +66,9 @@ plot(x,dx,type="l",cex=2,lw=3)
 #| layout-ncol: 3
 #| fig-cap: Normal Distribution
 #| fig-subcap: 
-  #|   - "Density"
-  #|   - "Cumulative"
-  #|   - "Quantile"
+#|   - "Density"
+#|   - "Cumulative"
+#|   - "Quantile"
 x = seq(-3,3, length.out= 1000)
 d = data.frame(x = x, 
                dx = dnorm(x), 
@@ -85,7 +83,7 @@ plot(d$px, d$qx, type = "l", lwd = 2, cex = 2, xlab = "px", ylab = "qx")
 #| tbl-cap: This is my first table
 #| label: tbl-lab
 library(knitr)
-kable(herad(cars))
+kable(head(cars))
 ```
 
 ```{r}
