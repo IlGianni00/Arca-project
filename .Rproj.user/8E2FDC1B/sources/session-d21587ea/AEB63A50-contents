@@ -1,0 +1,102 @@
+---
+title: "Code Chunks"
+author: "Gianni"
+format:
+  html:
+    code-tools: 
+     source: true
+     toggle: false
+     caption: Show the code for this document
+   grid:
+      sidebar-width: 300px
+      body-width: 900px
+      margin-width: 300px
+      gutter-width: 1.5rem
+   toc: true
+   toc-location: left
+   theme:
+    light: minty
+    dark: superhero
+self-contained: true
+lang: it
+---
+## Sub representation
+
+Subsection
+
+### Sub  Sub Sub section
+
+another sub section
+
+---
+
+```{r}
+#|lst-label: lst-default
+#|lst-label: default settings
+head(cars)
+```
+
+@lst-default presents the default setting of the code chunks
+
+```{r}
+#|echo: false
+#|lst.label: lst-echoF
+
+head(cars)
+```
+
+```{r}
+#|echo: true
+#|eval: false
+#|lst.label: lst-echoF
+#|lst.label: Echo TRUE, EVAL FALSE
+head(cars)
+```
+
+```{r}
+#|label: fig-normal
+#|fig-cap: a normal distribution
+x=seq(-3.2,length.out=10000)
+dx=dnorm(x)
+plot(x,dx,type="l",cex=2,lw=3)
+```
+
+@fig-normalPropeties illustrates properties @fig-normalPropeties1, @fig-normalPropeties2, @fig-normalPropeties3
+
+```{r}
+#| label: fig-distribution
+#| layout-ncol: 3
+#| fig-cap: Normal Distribution
+#| fig-subcap: 
+  #|   - "Density"
+  #|   - "Cumulative"
+  #|   - "Quantile"
+x = seq(-3,3, length.out= 1000)
+d = data.frame(x = x, 
+               dx = dnorm(x), 
+               px = pnorm(x), 
+               qx = qnorm(pnorm(x)))
+plot(d$x, d$dx, type = "l", lwd = 2, cex = 2, xlab = "x", ylab = "dx")
+plot(d$x, d$px, type = "l", lwd = 2, cex = 2, xlab = "x", ylab = "px")
+plot(d$px, d$qx, type = "l", lwd = 2, cex = 2, xlab = "px", ylab = "qx")
+```
+
+```{r}
+#| tbl-cap: This is my first table
+#| label: tbl-lab
+library(knitr)
+kable(herad(cars))
+```
+
+```{r}
+#| fig-column: margin
+#| tbl-cap: This is a table
+#| fig-cap: A graphics representation of the dataset 
+#| out-width: 100%
+kable(head(mtcars))  
+
+ggplot(mtcars, aes(hp, mpg, color = factor(am))) + geom_point()
+```
+
+
+

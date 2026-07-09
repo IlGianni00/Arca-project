@@ -1,0 +1,77 @@
+{
+    "sources": [
+        {
+            "URL": "https://www.R-project.org/",
+            "author": [
+                {
+                    "literal": "R Core Team"
+                }
+            ],
+            "id": "rsoft",
+            "issued": {
+                "date-parts": [
+                    [
+                        2025
+                    ]
+                ]
+            },
+            "publisher": "R Foundation for Statistical Computing",
+            "publisher-place": "Vienna, Austria",
+            "title": "R: A language and environment for statistical computing",
+            "title-short": "R",
+            "type": "book"
+        },
+        {
+            "ISBN": "978-3-319-24277-4",
+            "URL": "https://ggplot2.tidyverse.org",
+            "author": [
+                {
+                    "family": "Wickham",
+                    "given": "Hadley"
+                }
+            ],
+            "id": "ggplot",
+            "issued": {
+                "date-parts": [
+                    [
+                        2016
+                    ]
+                ]
+            },
+            "publisher": "Springer-Verlag New York",
+            "title": "ggplot2: Elegant graphics for data analysis",
+            "title-short": "ggplot2",
+            "type": "book"
+        },
+        {
+            "DOI": "https://doi.org/10.1037/met0000708",
+            "author": [
+                {
+                    "family": "Epifania",
+                    "given": "Ottavia M"
+                },
+                {
+                    "family": "Anselmi",
+                    "given": "Pasquale"
+                },
+                {
+                    "family": "Robusto",
+                    "given": "Egidio"
+                }
+            ],
+            "container-title": "Psychological Methods",
+            "id": "epifania2024",
+            "issued": {
+                "date-parts": [
+                    [
+                        2024
+                    ]
+                ]
+            },
+            "publisher": "American Psychological Association",
+            "title": "A guided tutorial on linear mixed-effects models for the analysis of accuracies and response times in experiments with fully crossed design.",
+            "type": "article-journal"
+        }
+    ],
+    "project_biblios": []
+}

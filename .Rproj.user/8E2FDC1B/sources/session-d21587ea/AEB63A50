@@ -1,0 +1,32 @@
+{
+    "id": "AEB63A50",
+    "path": "~/Arca-project/Code chunks.qmd",
+    "project_path": "Code chunks.qmd",
+    "type": "quarto_markdown",
+    "hash": "0",
+    "contents": "",
+    "dirty": true,
+    "created": 1783591430208.0,
+    "source_on_save": false,
+    "relative_order": 3,
+    "properties": {
+        "rmdVisualMode": "false",
+        "rmdVisualWrapConfigured": "true",
+        "tempName": "Untitled1",
+        "source_window_id": "",
+        "Source": "Source",
+        "cursorPosition": "8,45",
+        "scrollLine": "0",
+        "docOutlineVisible": "1",
+        "rmdVisualCollapsedChunks": "",
+        "rmdVisualModeLocation": "1431:1103.199951171875"
+    },
+    "folds": "",
+    "lastKnownWriteTime": 1783593995,
+    "encoding": "UTF-8",
+    "collab_server": "",
+    "source_window": "",
+    "last_content_update": 1783594617646,
+    "read_only": false,
+    "read_only_alternatives": []
+}
