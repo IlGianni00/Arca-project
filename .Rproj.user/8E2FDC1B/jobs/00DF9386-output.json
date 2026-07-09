@@ -4,3 +4,5 @@
 [1,"Output created: index.html\n\nWatching files for changes\n"]
 [1,"Browse at http://localhost:7093/\n"]
 [1,"Listening on http://127.0.0.1:7093/\n"]
+[1,"pandoc \n  to: html\n  output-file: index.html\n  standalone: true\n  section-divs: true\n  html-math-method: mathjax\n  wrap: none\n  default-image-extension: png\n  variables: {}\n  \nmetadata\n  document-css: false\n  link-citations: true\n  date-format: long\n  lang: en\n  engines:\n    - path: D:\\RStudio\\resources\\app\\bin\\quarto\\share\\extension-subtrees\\julia-engine\\_extensions\\julia-engine\\julia-engine.js\n  title: My first website\n  author: Gianni\n  \n"]
+[1,"Output created: index.html\n\nWatching files for changes\n"]
