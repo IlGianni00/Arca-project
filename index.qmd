@@ -1,8 +1,35 @@
 ---
 title: "My first website"
 author: "Gianni"
-format: html
+affiliation: "padua"
+date: today
+format:
+  html:
+   grid:
+      sidebar-width: 300px
+      body-width: 900px
+      margin-width: 300px
+      gutter-width: 1.5rem
+   toc: true
+   toc-location: left
+   theme:
+    light: minty
+    dark: superhero
+self-contained: true
+lang: it
 ---
 # Presentation
 
 This is my website
+
+## Sub representation
+
+Subsection
+
+### Sub  Sub Sub section
+
+another sub section
+
+#### My paragraph
+
+This is a paragraph
